@@ -39,7 +39,7 @@ The database consists of three main tables:
 ## 📊 Entity Relationship Diagram
 ![ERD Diagram](./assets/er_diagram.png)
 
-**Interactive ERD:** [View on DrawSQL](https://drawsql.app/teams/raz-2/diagrams/vehicle-rental-system)
+**Interactive ERD:** [View on DrawSQL](https://drawsql.app/teams/md-jamil/diagrams/vehicle-rental-system-ass)
 
 ### Relationship Summary
 
@@ -287,8 +287,7 @@ LIMIT 10;
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/mdmhrz/vehicle-rental-system_database_design.git
-   cd vehicle-rental-system_database_design
+   git clone https://github.com/jamilWebdesign2024/vehicle_rental_system_a3.git
    ```
 
 2. **Create the database**
@@ -451,10 +450,10 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ## 👤 Author
 
-**Md Mahir Hossain**
+**Md Jamil Uddin**
 
-- GitHub: [@mdmhrz](https://github.com/mdmhrz)
-- Repository: [vehicle-rental-system_database_design](https://github.com/mdmhrz/vehicle-rental-system_database_design)
+- GitHub: [@mdmhrz](https://github.com/jamilWebdesign2024)
+- Repository: [vehicle-rental-system_a3](https://github.com/jamilWebdesign2024/vehicle_rental_system_a3)
 
 ---
 
@@ -472,6 +471,6 @@ For questions or suggestions, please open an issue on GitHub or contact through 
 
 ---
 
-**Last Updated:** December 2024
+**Last Updated:** 07 Jan 2025
 
 **Version:** 1.0.0
